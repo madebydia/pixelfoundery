@@ -32,7 +32,7 @@ Every prompt produces a **single-file HTML project** — touch-friendly, sound e
 
 **This repo** — The static, forkable, zero-dependency version. 25+ templates, works offline, runs anywhere.
 
-**[madebydia.com/pixelfoundery](https://madebydia.com/pixelfoundery)** — The live version, runs entirely offline with curated prompt templates - no AI calls needed.
+**[madebydia.com/pixelfoundery](https://madebydia.com/pixelfoundery)** — The live version. Fully static and offline: it serves the same curated prompt templates with **no AI calls** (the earlier AI-backed generation was removed 2026-11 along with a hardcoded API key).
 
 ## How it works
 
@@ -53,16 +53,24 @@ Parents want to build with their kids using AI but don't know what to ask for. "
 
 ## Tech
 
-**This repo (static version):**
-- Single HTML file, zero dependencies
+- Single HTML file, zero dependencies, no AI calls anywhere (the live site was
+  de-AI'd in Nov 2026: the dead generation endpoint and a hardcoded API key
+  were removed — keep it fully static and never reintroduce keys into page
+  source)
 - 25+ prompt templates across 6 categories
 - Dark mode via `prefers-color-scheme`
 - Mobile-first, fully responsive
+- Plausible analytics (added Nov 2026)
+- Live on GitHub Pages at [madebydia.com/pixelfoundery](https://madebydia.com/pixelfoundery)
+  — branch-based Pages from `main`, no workflow file, no CNAME
 
-**Live site:**
-- Built on [Anything](https://anything.com)
-- AI generation via Claude Sonnet
-- Same UI, dynamic prompts
+## History / naming gotcha
+
+This repo was formerly named **`pixelfoundery.com`** (and even earlier hosted
+at its own domain, which is gone). The GitHub Pages path follows the repo
+name, so the canonical URL is `https://madebydia.com/pixelfoundery/`. Old
+`/pixelfoundery.com/` URLs redirect via GitHub, but canonical/og:url/README/
+llms.txt must all use the new path — don't reintroduce the old one.
 
 ## Links
 
