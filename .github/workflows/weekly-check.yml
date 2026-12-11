@@ -5,6 +5,9 @@ on:
     - cron: "23 22 * * 5"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 env:
   SITE_URL: https://madebydia.com/pixelfoundery/
 
