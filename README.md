@@ -77,6 +77,6 @@ llms.txt must all use the new path — don't reintroduce the old one.
 - **Live site:** [madebydia.com/pixelfoundery](https://madebydia.com/pixelfoundery)
 - **Newsletter:** [Raising Pixels](https://raisingpixels.dev)
 - **Kid's games:** [madladstudios.com](https://madladstudios.com)
-- **More project ideas:** [toddlerlabs.com](https://toddlerlabs.com)
+- **More project ideas:** [mama.dev](https://mama.dev)
 
 Built by [@madebydia](https://x.com/madebydia)
